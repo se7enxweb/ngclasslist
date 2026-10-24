@@ -18,6 +18,9 @@
     "require": {
         "se7enxweb/exponential-legacy-installer": "*"
     },
+    "replace": {
+        "netgen/ngclasslist": "self.version"
+    },
     "extra": {
         "ezpublish-legacy-extension-name": "ngclasslist"
     }
