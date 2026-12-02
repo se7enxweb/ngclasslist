@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ngclasslist",
     "description": "Netgen Class List Datatype is an Exponential extension that provides a datatype to select and store a list of content classes.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -16,12 +16,13 @@
         }
     ],
     "require": {
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "netgen/ngclasslist": "self.version"
     },
     "extra": {
+        "exponential-extension-name": "ngclasslist",
         "ezpublish-legacy-extension-name": "ngclasslist"
     }
 }
