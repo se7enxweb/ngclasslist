@@ -19,3 +19,5 @@ Suppose you are developing a Category class that has attributes which parametris
 [License](LICENSE)
 
 [Installation instructions](doc/INSTALL.md)
+
+**Official status:** Officially Supported for Exponential 6.
