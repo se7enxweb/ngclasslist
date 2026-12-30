@@ -21,3 +21,9 @@ Suppose you are developing a Category class that has attributes which parametris
 [Installation instructions](doc/INSTALL.md)
 
 **Official status:** Officially Supported for Exponential 6.
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
